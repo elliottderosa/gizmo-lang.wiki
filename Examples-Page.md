@@ -19,5 +19,6 @@ int beer_count = 0;
 write("99 bottles of beer on the wall");
 while (beer_count < 100) {
     write("Take 1 down, pass it around\n%{beer_count} bottles of beer on the wall");
+    beer_count = beer_count - 1;
 }
 ```
