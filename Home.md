@@ -1,5 +1,5 @@
 The Gizmo Wiki is where you can learn all different kinds of things about Gizmo!  
-On the right, there are a bunch of pages you can go to any time you want to.  
+On the right, there are a bunch of pages you can go to whenever you want!  
 
 ## Where Do I Start?
 If you are a beginner, check out the pages marked with `(Beginner Tutorial)`.  
